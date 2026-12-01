@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blox World</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #18191a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  text-align: center;
+  padding: 35px 0 20px;
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: white;
+}
+
+.login-box {
+  width: 390px;
+  max-width: 90%;
+  margin: 35px auto;
+  background: #242526;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 25px;
+  margin-top: 0;
+  margin-bottom: 28px;
+}
+
+label {
+  display: block;
+  margin: 15px 0 7px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background: #111;
+  color: white;
+  font-size: 15px;
+}
+
+.login-button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  border: none;
+  border-radius: 5px;
+  background: #777;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-button:hover {
+  background: #888;
+}
+
+.demo-note {
+  text-align: center;
+  color: #aaa;
+  font-size: 12px;
+  margin-top: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo">BLOX WORLD</div>
+</div>
+
+<div class="login-box">
+  <h1>LOG IN</h1>
+
+  <label>Username</label>
+  <input type="text" placeholder="Enter a demo username">
+
+  <label>Password</label>
+  <input type="password" placeholder="Demo password">
+
+  <button class="login-button" onclick="demoLogin()">
+    LOG IN
+  </button>
+
+  <div class="demo-note">
+    Demo page — information is not saved or sent anywhere.
+  </div>
+</div>
+
+<script>
+function demoLogin() {
+  alert("This is a demo login page. Nothing was submitted or saved.");
+}
+</script>
+
+</body>
+</html>
