@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Sign In</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    min-height: 100vh;
+    overflow: hidden;
+
+    background:
+        linear-gradient(rgba(0,0,0,.58), rgba(0,0,0,.68)),
+        linear-gradient(135deg, #263b58, #151b28 45%, #35203b);
+}
+
+/* Decorative game tiles */
+.background {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 22px;
+    padding: 25px;
+    transform: rotate(-5deg) scale(1.15);
+    z-index: -1;
+}
+
+.tile {
+    height: 170px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #4d6b8c, #26364d);
+    box-shadow: 0 8px 25px rgba(0,0,0,.4);
+}
+
+.tile:nth-child(2) { background: linear-gradient(135deg,#705c9c,#30254c); }
+.tile:nth-child(3) { background: linear-gradient(135deg,#4d927f,#193e39); }
+.tile:nth-child(4) { background: linear-gradient(135deg,#a26b52,#4c2d28); }
+.tile:nth-child(5) { background: linear-gradient(135deg,#496d9e,#202f4a); }
+.tile:nth-child(6) { background: linear-gradient(135deg,#8a5682,#3b253d); }
+.tile:nth-child(7) { background: linear-gradient(135deg,#5b9b65,#294b31); }
+.tile:nth-child(8) { background: linear-gradient(135deg,#967447,#493622); }
+.tile:nth-child(9) { background: linear-gradient(135deg,#496b9d,#242d50); }
+.tile:nth-child(10) { background: linear-gradient(135deg,#7e4e4e,#3c2525); }
+
+/* Header */
+header {
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.logo {
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #e63946;
+}
+
+.login {
+    position: absolute;
+    right: 30px;
+    top: 18px;
+    background: white;
+    color: #222;
+    border: 0;
+    border-radius: 7px;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Signup box */
+.card {
+    width: 390px;
+    max-width: calc(100% - 30px);
+    margin: 25px auto 0;
+    padding: 25px 28px 30px;
+    background: rgba(27, 31, 34, .96);
+    border-radius: 8px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.55);
+}
+
+.card h1 {
+    text-align: center;
+    font-size: 22px;
+    margin: 0 0 22px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 15px 0 7px;
+}
+
+.birthday {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr 1fr;
+    gap: 7px;
+}
+
+select,
+input {
+    width: 100%;
+    height: 42px;
+    background: #101214;
+    color: #ddd;
+    border: 1px solid #777;
+    border-radius: 6px;
+    padding: 0 11px;
+    font-size: 14px;
+}
+
+.signup {
+    width: 100%;
+    height: 45px;
+    margin-top: 22px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signup:hover {
+    background: #f04b57;
+}
+
+.note {
+    text-align: center;
+    color: #999;
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 17px;
+}
+
+@media (max-width: 600px) {
+    .logo {
+        font-size: 28px;
+    }
+
+    .login {
+        right: 12px;
+        padding: 9px 15px;
+    }
+
+    .card {
+        margin-top: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background">
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+</div>
+
+<header>
+    <div class="logo">ROB <span>LOX</span></div>
+    <button class="login" onclick="alert('Demo login button')">Log In</button>
+</header>
+
+<main class="card">
+
+    <h1>SIGN UP AND START HAVING FUN!</h1>
+
+    <label>Birthday</label>
+
+    <div class="birthday">
+        <select>
+            <option>Month</option>
+            <option>January</option>
+            <option>February</option>
+            <option>March</option>
+            <option>April</option>
+            <option>May</option>
+            <option>June</option>
+            <option>July</option>
+            <option>August</option>
+            <option>September</option>
+            <option>October</option>
+            <option>November</option>
+            <option>December</option>
+        </select>
+
+        <select>
+            <option>Day</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+
+        <select>
+            <option>Year</option>
+            <option>2026</option>
+            <option>2025</option>
+            <option>2024</option>
+            <option>2023</option>
+        </select>
+    </div>
+
+    <label>Username</label>
+    <input type="text" placeholder="Choose a username">
+
+    <label>Password</label>
+    <input type="password" placeholder="Demo password field">
+
+    <button class="signup" onclick="alert('This is a demo page — nothing was submitted.')">
+        SIGN UP
+    </button>
+
+    <div class="note">
+        This is an original Blox World fan-made demo page.
+        <br>
+        No login information is collected or stored.
+    </div>
+
+</main>
+
+</body>
+</html>
